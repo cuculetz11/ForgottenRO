@@ -35,10 +35,3 @@ ForgottenRO/
    ```
 3. Deschide `http://localhost:4200`.
 
-## Reguli Git (fără conflicte)
-
-- **Cosmin:** `gis/` + `frontend/src/app/pages/map/` + `frontend/src/app/services/arcgis*`
-- **Alexia:** `backend/` + scripturi SQL/RLS Supabase + `frontend/src/app/services/supabase.service.ts`
-- **Rareș:** componente UI noi în `frontend/src/app/pages/` (login, register, profile, place-details, proposal, moderation, trip, walk, outings, chat)
-- Lucrați pe branch-uri per task (ex. `feat/B1-supabase-schema`, `feat/A7-renderer`) și deschideți Pull Request către `main`.
-
