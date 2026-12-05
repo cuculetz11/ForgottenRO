@@ -1,0 +1,74 @@
+<div class="app-shell">
+  <mat-toolbar color="primary" class="top-nav">
+    <button
+      mat-icon-button
+      (click)="togglePanel()"
+      [matTooltip]="panelOpen() ? 'Ascunde panoul lateral' : 'Arată panoul lateral'"
+      aria-label="Comută panoul lateral"
+    >
+      <mat-icon>{{ panelOpen() ? 'menu_open' : 'menu' }}</mat-icon>
+    </button>
+
+    <a class="brand" routerLink="/harta">
+      <mat-icon class="brand-icon">explore</mat-icon>
+      <span>ForgottenRO</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Navigare principală">
+      @for (tab of navTabs; track tab.route) {
+        <a
+          mat-button
+          [routerLink]="tab.route"
+          routerLinkActive="active-tab"
+          class="nav-tab"
+        >
+          <mat-icon>{{ tab.icon }}</mat-icon>
+          <span class="tab-label">{{ tab.label }}</span>
+        </a>
+      }
+    </nav>
+
+    <span class="spacer"></span>
+
+    <a
+      mat-icon-button
+      routerLink="/moderare"
+      routerLinkActive="active-tab"
+      matTooltip="Panou moderare"
+      aria-label="Panou moderare"
+    >
+      <mat-icon>verified_user</mat-icon>
+    </a>
+
+    <a
+      mat-icon-button
+      routerLink="/profil"
+      routerLinkActive="active-tab"
+      matTooltip="Profil & Setări"
+      aria-label="Profil și setări"
+    >
+      <mat-icon>person</mat-icon>
+    </a>
+
+    <a
+      mat-stroked-button
+      routerLink="/login"
+      class="login-btn"
+    >
+      <mat-icon>login</mat-icon>
+      <span>Login</span>
+    </a>
+  </mat-toolbar>
+
+  <main class="workspace">
+    @if (panelOpen()) {
+      <aside class="side-panel">
+        <router-outlet></router-outlet>
+      </aside>
+    }
+
+    <section class="map-container">
+      <app-map></app-map>
+    </section>
+  </main>
+</div>

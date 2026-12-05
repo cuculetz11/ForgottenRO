@@ -1,0 +1,38 @@
+.map-wrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.map-view {
+  width: 100%;
+  height: 100%;
+}
+
+.map-status-badge {
+  position: absolute;
+  bottom: 16px;
+  right: 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(17, 24, 39, 0.85);
+  color: #f9fafb;
+  font-size: 12px;
+  font-weight: 500;
+  pointer-events: none;
+  z-index: 4;
+}
+
+.map-status-badge .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #f59e0b;
+}
+
+.map-status-badge.ready .dot {
+  background: #22c55e;
+}

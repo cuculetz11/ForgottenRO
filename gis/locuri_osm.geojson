@@ -1,0 +1,7964 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.398246,
+          46.155613
+        ]
+      },
+      "properties": {
+        "osm_id": "node/279900985",
+        "name": "Bazilica Romană",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.941053,
+          47.033173
+        ]
+      },
+      "properties": {
+        "osm_id": "node/282415177",
+        "name": "Palatul Cnejilor",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.776743,
+          47.040468
+        ]
+      },
+      "properties": {
+        "osm_id": "node/300562809",
+        "name": "Telefericul din Chișinău (închisă)",
+        "historic": "",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.138794,
+          45.378968
+        ]
+      },
+      "properties": {
+        "osm_id": "node/303901955",
+        "name": "Cetatea Dinogeția",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.466146,
+          43.708451
+        ]
+      },
+      "properties": {
+        "osm_id": "node/305333257",
+        "name": "Римски терми",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.465225,
+          43.707776
+        ]
+      },
+      "properties": {
+        "osm_id": "node/305333262",
+        "name": "Обществена сграда",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.465836,
+          43.709934
+        ]
+      },
+      "properties": {
+        "osm_id": "node/305333263",
+        "name": "Храм на Фортуна",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.466058,
+          43.711342
+        ]
+      },
+      "properties": {
+        "osm_id": "node/305333268",
+        "name": "Храм на Юпитер",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.448504,
+          45.857087
+        ]
+      },
+      "properties": {
+        "osm_id": "node/318909013",
+        "name": "Cetatea Crizbav",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "yes",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.252762,
+          47.814507
+        ]
+      },
+      "properties": {
+        "osm_id": "node/324012523",
+        "name": "Климентове",
+        "historic": "",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.058016,
+          45.434524
+        ]
+      },
+      "properties": {
+        "osm_id": "node/352824043",
+        "name": "Poartă de han turcesc",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.897782,
+          47.425914
+        ]
+      },
+      "properties": {
+        "osm_id": "node/380541235",
+        "name": "Curtea Domnească",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "yes",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.968211,
+          46.227984
+        ]
+      },
+      "properties": {
+        "osm_id": "node/394139685",
+        "name": "Moara de Apă(fundația)",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.971551,
+          46.224601
+        ]
+      },
+      "properties": {
+        "osm_id": "node/394139688",
+        "name": "Ruine Barajul Morii",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.621699,
+          45.494396
+        ]
+      },
+      "properties": {
+        "osm_id": "node/412407560",
+        "name": "Fundația Castel Peleș inițial",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.166637,
+          45.755924
+        ]
+      },
+      "properties": {
+        "osm_id": "node/435243483",
+        "name": "Biserica rupestră",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.428266,
+          45.414875
+        ]
+      },
+      "properties": {
+        "osm_id": "node/469184172",
+        "name": "Cruce",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.69324,
+          47.672764
+        ]
+      },
+      "properties": {
+        "osm_id": "node/490134939",
+        "name": "Puțul Francisc",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.572379,
+          46.064925
+        ]
+      },
+      "properties": {
+        "osm_id": "node/718471897",
+        "name": "Ruine casă epoca romană",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.882745,
+          44.550285
+        ]
+      },
+      "properties": {
+        "osm_id": "node/775583921",
+        "name": "Fosta Gară Burdea",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.550275,
+          45.184866
+        ]
+      },
+      "properties": {
+        "osm_id": "node/877293858",
+        "name": "ruine",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.578857,
+          47.476005
+        ]
+      },
+      "properties": {
+        "osm_id": "node/896978567",
+        "name": "Cetatea Chioarului",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.45,
+          44.716666
+        ]
+      },
+      "properties": {
+        "osm_id": "node/959801974",
+        "name": "Ada-Kaleh",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.955918,
+          45.512562
+        ]
+      },
+      "properties": {
+        "osm_id": "node/968832471",
+        "name": "Curte Nobiliară Sălașu de Sus",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.993381,
+          44.278856
+        ]
+      },
+      "properties": {
+        "osm_id": "node/1150854784",
+        "name": "Vechea Școală",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.945608,
+          45.380812
+        ]
+      },
+      "properties": {
+        "osm_id": "node/1248931702",
+        "name": "Fosta Primărie a comunei Putreda",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.943584,
+          47.05097
+        ]
+      },
+      "properties": {
+        "osm_id": "node/1311238534",
+        "name": "Fortress Walls",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.27807,
+          46.240225
+        ]
+      },
+      "properties": {
+        "osm_id": "node/1330775117",
+        "name": "Biserica Fortificată",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.599444,
+          43.963333
+        ]
+      },
+      "properties": {
+        "osm_id": "node/1345934685",
+        "name": "Борач",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.460384,
+          44.168828
+        ]
+      },
+      "properties": {
+        "osm_id": "node/1345934690",
+        "name": "Острвица",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.973503,
+          43.6358
+        ]
+      },
+      "properties": {
+        "osm_id": "node/1345934691",
+        "name": "Грабовац",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.836332,
+          44.648149
+        ]
+      },
+      "properties": {
+        "osm_id": "node/1361065781",
+        "name": "Adventure Hub Camp",
+        "historic": "",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "yes",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.366616,
+          45.103519
+        ]
+      },
+      "properties": {
+        "osm_id": "node/1439234419",
+        "name": "Mircea cel Bătrân fortress",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.780598,
+          45.684581
+        ]
+      },
+      "properties": {
+        "osm_id": "node/1452927317",
+        "name": "Ruinele Furnalului Toplița",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.850125,
+          45.994254
+        ]
+      },
+      "properties": {
+        "osm_id": "node/1579334064",
+        "name": "Cetatea Hereț",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.185757,
+          44.989322
+        ]
+      },
+      "properties": {
+        "osm_id": "node/1585904023",
+        "name": "Abandoned church",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.332806,
+          47.867744
+        ]
+      },
+      "properties": {
+        "osm_id": "node/1699571496",
+        "name": "Barlanglakások",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.17427,
+          45.866105
+        ]
+      },
+      "properties": {
+        "osm_id": "node/1770810276",
+        "name": "Cetatea Făget",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "yes",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.323145,
+          46.930827
+        ]
+      },
+      "properties": {
+        "osm_id": "node/1812937378",
+        "name": "Petrodava",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "yes",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.53559,
+          45.958756
+        ]
+      },
+      "properties": {
+        "osm_id": "node/1823519894",
+        "name": "Bastion mânăstire Apața",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.601395,
+          46.990891
+        ]
+      },
+      "properties": {
+        "osm_id": "node/1835066409",
+        "name": "Biserica lui Cujbă",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.585538,
+          46.985929
+        ]
+      },
+      "properties": {
+        "osm_id": "node/1835073197",
+        "name": "ruine schit",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.410252,
+          43.79701
+        ]
+      },
+      "properties": {
+        "osm_id": "node/1855474389",
+        "name": "Cetatea Albești",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "yes",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.580466,
+          43.783322
+        ]
+      },
+      "properties": {
+        "osm_id": "node/1856873891",
+        "name": "Cazemată",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.213581,
+          47.421945
+        ]
+      },
+      "properties": {
+        "osm_id": "node/1912831487",
+        "name": "Ruinele Bisericii Romano-Catolice Sfânta Fecioară",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.775752,
+          48.187321
+        ]
+      },
+      "properties": {
+        "osm_id": "node/1947366812",
+        "name": "Руїни Квасівського замку",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.230193,
+          45.835367
+        ]
+      },
+      "properties": {
+        "osm_id": "node/1995721666",
+        "name": "Sikló alsó állomása",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.237123,
+          45.825831
+        ]
+      },
+      "properties": {
+        "osm_id": "node/1995814912",
+        "name": "Sikló felső állomása",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.837547,
+          45.803203
+        ]
+      },
+      "properties": {
+        "osm_id": "node/2161480734",
+        "name": "Cetate Medievala",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.863229,
+          46.774632
+        ]
+      },
+      "properties": {
+        "osm_id": "node/2170715290",
+        "name": "Cetatea Ghurghiu",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4619,
+          45.992655
+        ]
+      },
+      "properties": {
+        "osm_id": "node/2291101910",
+        "name": "palisada",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.377918,
+          46.930146
+        ]
+      },
+      "properties": {
+        "osm_id": "node/2310864534",
+        "name": "ruine",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.607174,
+          45.430836
+        ]
+      },
+      "properties": {
+        "osm_id": "node/2312555379",
+        "name": "Stana abandonata",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.474373,
+          48.133848
+        ]
+      },
+      "properties": {
+        "osm_id": "node/2322992325",
+        "name": "Dédesi vár",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.967171,
+          47.251004
+        ]
+      },
+      "properties": {
+        "osm_id": "node/2335908841",
+        "name": "Cetatea Ciceului",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.671376,
+          46.976676
+        ]
+      },
+      "properties": {
+        "osm_id": "node/2379418452",
+        "name": "Cetatea Dăbâca",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.322261,
+          45.318631
+        ]
+      },
+      "properties": {
+        "osm_id": "node/2400746238",
+        "name": "Stana Rotunda",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.314678,
+          45.309126
+        ]
+      },
+      "properties": {
+        "osm_id": "node/2400746312",
+        "name": "Stana Turneanu",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.053276,
+          45.472767
+        ]
+      },
+      "properties": {
+        "osm_id": "node/2441807904",
+        "name": "Cetatea Tabla Buții",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.67763,
+          45.14101
+        ]
+      },
+      "properties": {
+        "osm_id": "node/2461531723",
+        "name": "Bis Săn Nicoară",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.71092,
+          47.050525
+        ]
+      },
+      "properties": {
+        "osm_id": "node/2467447673",
+        "name": "Domeniul Coroanei",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.011481,
+          45.929004
+        ]
+      },
+      "properties": {
+        "osm_id": "node/2614878891",
+        "name": "Biserica Săsească (ruine)",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.36428,
+          48.049186
+        ]
+      },
+      "properties": {
+        "osm_id": "node/2738193696",
+        "name": "Bélapátfalvai ciszterci kolostor",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.891015,
+          45.210092
+        ]
+      },
+      "properties": {
+        "osm_id": "node/2832321027",
+        "name": "Cetatea Caraș (Turcului)",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.533262,
+          44.763317
+        ]
+      },
+      "properties": {
+        "osm_id": "node/2881256615",
+        "name": "Pivniță - fosta proprietate a familiei Cantacuzino",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.532881,
+          44.762475
+        ]
+      },
+      "properties": {
+        "osm_id": "node/2881256616",
+        "name": "Anexă - fostă proprietate a familiei Cantacuzino",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.847804,
+          46.1131
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3016142060",
+        "name": "Piatra Șoimilor",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.839265,
+          46.091657
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3016142061",
+        "name": "Cetatea Vápa",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.774277,
+          44.935944
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3038675678",
+        "name": "Cetatea Ilidia",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.744694,
+          45.386683
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3072958189",
+        "name": "Cetatea Cuiești",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.474058,
+          48.213909
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3120338036",
+        "name": "Bánhorváti vár romjai",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.556716,
+          46.474379
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3152249725",
+        "name": "Mină de fier",
+        "historic": "",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.554708,
+          46.478322
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3152252897",
+        "name": "Mină",
+        "historic": "",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.861592,
+          43.718965
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3202498662",
+        "name": "Cetatea Medievală Turnu",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "yes",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.554109,
+          47.156014
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3203231678",
+        "name": "Cazemata de pe Dealul Galata",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.432326,
+          48.090998
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3244576711",
+        "name": "Gerenna-vár",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.521977,
+          48.003855
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3244742743",
+        "name": "Füzérkő vára",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.690667,
+          47.987938
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3252059418",
+        "name": "Halomvár",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.59917,
+          48.095365
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3319479703",
+        "name": "Vesszősi ház helye",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.83604,
+          47.572746
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3354834010",
+        "name": "Somafalva templomhely",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "Középkori falu templomának körülbelüli helye, magaslaton. A törökök pusztították el a falut. Zoltai Lajos ásatással feltárta a XX. században. Ma már a romok a felszín alatt vannak, földszínen néhány kisebb tégladarab mutatja a helyet.",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.898094,
+          46.467841
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3372891739",
+        "name": "Szent László-kápolna",
+        "historic": "ruins",
+        "building": "chapel",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.459637,
+          46.94599
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3396861616",
+        "name": "Ruinele Bisericii Luterane",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.564608,
+          47.224943
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3432034640",
+        "name": "Fehértemplom-rom",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.615889,
+          48.0105
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3437753607",
+        "name": "Alsó-Kecskevár romjai",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.663537,
+          48.009817
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3437753914",
+        "name": "Majorvár romjai",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.660538,
+          48.013795
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3437755686",
+        "name": "Rom",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.566488,
+          47.932942
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3445460163",
+        "name": "Cserépvár",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.62129,
+          47.950062
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3445462478",
+        "name": "Kácsi várrom",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.639494,
+          47.98124
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3445463820",
+        "name": "Örsúr vára",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "földvár maradvány",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.417658,
+          48.084735
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3447341685",
+        "name": "Éleskővár",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.627933,
+          48.208267
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3454463497",
+        "name": "beomlott pincék",
+        "historic": "",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.414343,
+          48.1298
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3469931808",
+        "name": "Vasaló bástya, nyakfal maradvány",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.414591,
+          48.129688
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3469931809",
+        "name": "Vasaló bástya, oromfal maradvány",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.412632,
+          48.129537
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3469932201",
+        "name": "Merítő-bástya romjai",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.412848,
+          48.129493
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3469932211",
+        "name": "Pillér maradvány",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.354416,
+          47.957005
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3470093848",
+        "name": "Pálos kolostorrom",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "1346",
+        "addr_county": "",
+        "access": "",
+        "description": "Mária Magdolna kolostor romjai, Fodor Lészló régész feltárása 1980-82",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.452893,
+          48.211022
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3484798433",
+        "name": "Dedevár",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.428951,
+          47.838138
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3484823502",
+        "name": "A Sárvár-dombi monostor maradványai",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.63644,
+          46.290244
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3487655332",
+        "name": "Blaskovics-kriptakápolna",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.638326,
+          47.511848
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3487705789",
+        "name": "Domonkos templom romja",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "1250",
+        "addr_county": "",
+        "access": "",
+        "description": "Árpádkori templomrom. Mária kegytemplom, román stílusban épült 1250-1300 közt. 1706-ban Rabutin tábornok leromboltatta, a falut felégette.",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.612103,
+          46.443372
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3488445965",
+        "name": "Istálló rom",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.503351,
+          46.731654
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3493458511",
+        "name": "Cetatea Fetei",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "yes",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.411336,
+          48.208397
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3517434809",
+        "name": "Зруйнований міст",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.426056,
+          48.192163
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3530856947",
+        "name": "Зруйнований будиночок",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "Some ruined wooden house",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.355109,
+          45.865407
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3712152357",
+        "name": "Cetatea Comăna",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.744619,
+          44.66775
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3736099159",
+        "name": "Ruinele Conacului Zappa",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "1857",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.825205,
+          47.697586
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3928496242",
+        "name": "Ruine chilii",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.825088,
+          47.697754
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3928496243",
+        "name": "Beciuri",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.279031,
+          45.626127
+        ]
+      },
+      "properties": {
+        "osm_id": "node/4161669390",
+        "name": "Cetatea Fetele Albe",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "Fetele Albe se pare ca a fost o asezare exclusiv religioasa, apartinand preoteselor de acum 2000 de ani, despartita printr-o vale ingusta de capitala Daciei – Sarmizegetusa Regia. Se spune ca preotesele formau in “scoala din cetate” viitoarele repere spir",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.463081,
+          46.862074
+        ]
+      },
+      "properties": {
+        "osm_id": "node/4287464829",
+        "name": "Cazemată (nefuncțională)",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.463663,
+          46.863539
+        ]
+      },
+      "properties": {
+        "osm_id": "node/4287464830",
+        "name": "Cazemată (nefuncțională)",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.4641,
+          46.865941
+        ]
+      },
+      "properties": {
+        "osm_id": "node/4287464839",
+        "name": "Cazemată (nefuncțională)",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.463441,
+          46.86908
+        ]
+      },
+      "properties": {
+        "osm_id": "node/4287464840",
+        "name": "Cazemată (nefuncțională)",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.462679,
+          46.870778
+        ]
+      },
+      "properties": {
+        "osm_id": "node/4287464841",
+        "name": "Cazemată (nefuncțională)",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.461622,
+          46.872773
+        ]
+      },
+      "properties": {
+        "osm_id": "node/4287464842",
+        "name": "Cazemată (nefuncțională)",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.577447,
+          47.661684
+        ]
+      },
+      "properties": {
+        "osm_id": "node/4412055890",
+        "name": "Ruinele Mănăstirii Moldovița",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.363707,
+          45.104747
+        ]
+      },
+      "properties": {
+        "osm_id": "node/4663411795",
+        "name": "Amplasament Fost Restaurant Elysée",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.528814,
+          43.917679
+        ]
+      },
+      "properties": {
+        "osm_id": "node/4681480603",
+        "name": "Манастир Петруша",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.759359,
+          47.513751
+        ]
+      },
+      "properties": {
+        "osm_id": "node/4684229240",
+        "name": "Szent János-templom romja",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.116463,
+          45.162465
+        ]
+      },
+      "properties": {
+        "osm_id": "node/4711203593",
+        "name": "Grădiniță Bărbătești",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "permit",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.59261,
+          45.632447
+        ]
+      },
+      "properties": {
+        "osm_id": "node/4737917173",
+        "name": "Ruinele capelei Sf. Leonard",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.671248,
+          45.04761
+        ]
+      },
+      "properties": {
+        "osm_id": "node/4794843919",
+        "name": "Cetățuia (amplasament cetate dacică)",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.691795,
+          48.018344
+        ]
+      },
+      "properties": {
+        "osm_id": "node/4795184759",
+        "name": "kőfalmaradvány",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.11787,
+          45.165121
+        ]
+      },
+      "properties": {
+        "osm_id": "node/4817663025",
+        "name": "Magazin Electra",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "no",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.267791,
+          43.642108
+        ]
+      },
+      "properties": {
+        "osm_id": "node/4885479518",
+        "name": "terme",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.116447,
+          45.162246
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5144767027",
+        "name": "Fosta centrală telefonică",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.114949,
+          45.157763
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5144781070",
+        "name": "Troiță distrusă",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.588899,
+          43.818976
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5169957429",
+        "name": "Cazemata",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.929735,
+          44.668464
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5197877217",
+        "name": "Остаци цркве",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "yes",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.112935,
+          44.437613
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5235544321",
+        "name": "CatiStudio",
+        "historic": "",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.400715,
+          45.693385
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5327469154",
+        "name": "Cetatea Neagră",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.873605,
+          46.254582
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5380008499",
+        "name": "Ruinele Bisericii Greco-Catolice Ocnișoara",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.439373,
+          47.878353
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5401204176",
+        "name": "Csúnyamunka",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "yes",
+        "description": "Török őrtorony",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.15123,
+          45.796368
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5479703128",
+        "name": "Depozitele Medievale de Cereale",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "Fostele Depozite Subterane de Cereale",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.151176,
+          45.796588
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5479703131",
+        "name": "Depozitele Medievale de Cereale",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "Fostele Depozite Subterane de Cereale",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.150178,
+          45.797281
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5479703135",
+        "name": "Ruinele Capelei Ladislau",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.641257,
+          47.978383
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5536938452",
+        "name": "Latorvár (toronymaradvány)",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.886297,
+          43.624278
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5583913223",
+        "name": "Rimski bunar",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.791236,
+          44.978083
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5629117259",
+        "name": "Ruina Palatului Postelnicului Cantacuzino",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.683686,
+          45.721859
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5774055460",
+        "name": "Mlin Budućnost",
+        "historic": "",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.247279,
+          44.521382
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5795264575",
+        "name": "Zidul Curții Domnești a lui Radu de la Afumați",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.152927,
+          45.796941
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5861316144",
+        "name": "Restul Capelei Sf. Ladislau - Casa Lutsch",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.2109,
+          47.162515
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5863225732",
+        "name": "Buncăr Nr 409 TiRF",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.17596,
+          47.17265
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5863225733",
+        "name": "Buncăr Nr 406 TiRF",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.201401,
+          47.188879
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5863225734",
+        "name": "Buncăr Nr 404 TiRF",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.191195,
+          47.231235
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5863225735",
+        "name": "ДОТ № 302 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.186385,
+          47.216535
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5863225736",
+        "name": "ДОТ № 301 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.088283,
+          47.327369
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5863225737",
+        "name": "Buncăr Nr 282 TiRF",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.143132,
+          47.26202
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5863225738",
+        "name": "ДОТ № 213 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.149267,
+          47.247021
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5863225739",
+        "name": "ДОТ № 212 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.104851,
+          47.304069
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5863225746",
+        "name": "Buncăr Nr 203 TiRF",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.226199,
+          47.398503
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5863225747",
+        "name": "ДОТ № 101 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.20152,
+          47.180608
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5863508255",
+        "name": "Buncăr Nr 485 TiRF",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.114825,
+          47.08829
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5863508256",
+        "name": "Buncăr Nr 452 TiRF",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.211178,
+          47.1727
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5863508257",
+        "name": "Buncăr Nr 444 TiRF",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.17029,
+          47.159187
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5863508258",
+        "name": "Buncăr Nr 431 TiRF",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.080911,
+          47.120154
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5863508259",
+        "name": "Buncăr Nr 419 TiRF",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.174745,
+          47.154978
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5863508260",
+        "name": "Buncăr Nr 416 TiRF",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.185256,
+          47.20743
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5863508261",
+        "name": "Buncăr Nr 415 TiRF",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.168644,
+          47.154934
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5863508262",
+        "name": "Buncăr Nr 414 TiRF",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.073645,
+          47.100701
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5863512489",
+        "name": "Buncăr nr. 413 TiRF",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.131209,
+          47.094459
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5863512490",
+        "name": "Buncăr Nr 412 TiRF",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.446685,
+          46.980519
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5864111100",
+        "name": "Buncăr Nr 805 TiRF",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.426369,
+          46.977363
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5864111101",
+        "name": "Buncăr Nr 752 TiRF",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.442799,
+          46.970633
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5864111102",
+        "name": "ДОТ № 713 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.436353,
+          46.971635
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5864111103",
+        "name": "ДОТ № 711 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.383668,
+          46.996374
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5864111104",
+        "name": "ДОТ № 701 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.43617,
+          47.03079
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5864111105",
+        "name": "ДОТ № 685 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.430447,
+          47.04015
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5864111106",
+        "name": "ДОТ № 648 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.449651,
+          47.030944
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5864111107",
+        "name": "ДОТ № 645 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.404544,
+          47.016544
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5864111108",
+        "name": "ДОТ № 608 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.313586,
+          47.103848
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5864111109",
+        "name": "ДОТ № 525 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.292339,
+          47.114748
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5864111110",
+        "name": "ДОТ № 521 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.300553,
+          47.107307
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5864111111",
+        "name": "ДОТ № 512 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.297851,
+          47.137796
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5864111112",
+        "name": "ДОТ № 506 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.279771,
+          47.149037
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5864111113",
+        "name": "ДОТ № 503 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.170438,
+          47.164127
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5864111114",
+        "name": "Buncăr Nr xx TiRF",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.478837,
+          46.899768
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5864321398",
+        "name": "ДОТ № 915 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.525918,
+          46.915939
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5864321399",
+        "name": "ДОТ № 907 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.492701,
+          46.873565
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5864321400",
+        "name": "ДОТ № 905 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.506367,
+          46.890615
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5864321401",
+        "name": "ДОТ № 904 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.51439,
+          46.9061
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5864321402",
+        "name": "ДОТ № 903 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.490417,
+          46.854427
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5864321403",
+        "name": "ДОТ № 902 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.484531,
+          46.888094
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5864321404",
+        "name": "ДОТ № 901 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.511764,
+          46.976453
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5864321405",
+        "name": "ДОТ № 883 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.447781,
+          46.967935
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5864321406",
+        "name": "ДОТ № 882 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.507604,
+          46.979561
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5864321407",
+        "name": "ДОТ № 881 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.457851,
+          46.962332
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5864321408",
+        "name": "ДОТ № 844 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.514063,
+          46.978023
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5864321409",
+        "name": "ДОТ № 843 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.49577,
+          46.986525
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5864321410",
+        "name": "Buncăr Nr 842 TiRF",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.488227,
+          46.999769
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5864321411",
+        "name": "Buncăr Nr 841 TiRF",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.470753,
+          46.952868
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5864321412",
+        "name": "ДОТ № 802 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.44838,
+          46.98216
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5864392474",
+        "name": "Buncăr Nr xx TiRF",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.525163,
+          46.893667
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5864392475",
+        "name": "Buncăr Nr xx TiRF",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.515013,
+          46.897209
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5864392476",
+        "name": "Buncăr Nr xx TiRF",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.528823,
+          46.889996
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5864392477",
+        "name": "Buncăr Nr xx TiRF",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.522053,
+          46.917315
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5864392478",
+        "name": "ДОТ № 986 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.518383,
+          46.918152
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5864392479",
+        "name": "ДОТ № 983 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.520034,
+          46.922581
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5864392480",
+        "name": "ДОТ № 982? ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.487642,
+          46.859844
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5864392481",
+        "name": "ДОТ № 953 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.469674,
+          46.912462
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5864392482",
+        "name": "ДОТ № 951 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.533582,
+          46.954794
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5864392483",
+        "name": "Buncăr Nr 945 TiRF",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.51119,
+          46.963021
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5864392484",
+        "name": "ДОТ № 941 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.485828,
+          46.879002
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5864392885",
+        "name": "ДОТ № 916 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.527755,
+          46.809538
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5865142287",
+        "name": "ДОТ № 1031 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.534647,
+          46.843004
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5865142296",
+        "name": "ДОТ № 1020 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.55108,
+          46.825082
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5865142297",
+        "name": "ДОТ № 1015 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.549578,
+          46.791673
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5865142299",
+        "name": "ДОТ № 1009 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.551914,
+          46.874821
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5865142303",
+        "name": "ДОТ № 920 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.548236,
+          46.887682
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5865142304",
+        "name": "Buncăr Nr 912 TiRF",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.533235,
+          46.853863
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5865142305",
+        "name": "Buncăr Nr 909 TiRF",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.497401,
+          46.864347
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5865142306",
+        "name": "ДОТ № 906 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.695812,
+          46.797613
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5865484422",
+        "name": "ДОТ № 1142 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.655781,
+          46.791337
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5865484423",
+        "name": "ДОТ № 1116 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.669103,
+          46.761005
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5865484427",
+        "name": "ДОТ № 1103 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.565931,
+          46.871826
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5865484428",
+        "name": "ДОТ б/н ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.572867,
+          46.847338
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5865484429",
+        "name": "ДОТ № 1081 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.579543,
+          46.823072
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5865484430",
+        "name": "ДОТ № 1055 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.313951,
+          47.142281
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5866130840",
+        "name": "ДОТ № 518 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.691158,
+          46.718477
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5866130843",
+        "name": "ДОТ № 1205 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.682931,
+          46.815866
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5866130844",
+        "name": "ДОТ № 1184 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.643304,
+          46.817647
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5866130846",
+        "name": "ДОТ № 1152 ТиУР",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.599913,
+          46.149066
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5890247696",
+        "name": "A hajdani vasúti híd pillére",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.75901,
+          46.824201
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5907125511",
+        "name": "Băile sărate vechi",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.241729,
+          44.206639
+        ]
+      },
+      "properties": {
+        "osm_id": "node/5923921445",
+        "name": "Tursko Kupatilo",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.241204,
+          47.661395
+        ]
+      },
+      "properties": {
+        "osm_id": "node/6024401805",
+        "name": "Cetatea Scheii",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.895481,
+          45.986039
+        ]
+      },
+      "properties": {
+        "osm_id": "node/6051364293",
+        "name": "Cetatea Cinceaș",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.530871,
+          46.029637
+        ]
+      },
+      "properties": {
+        "osm_id": "node/6055028295",
+        "name": "Fântâna lui Ferdinand",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "Fantana numita a lui Ferdinand, dupa vizita regelui pe frontul ww1, de unde isi luau apa 4 armate: romana, ruseasca, austro-ungara si germana.",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.099621,
+          44.432031
+        ]
+      },
+      "properties": {
+        "osm_id": "node/6164079115",
+        "name": "Ruinele Hanului Greci",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.099412,
+          44.432214
+        ]
+      },
+      "properties": {
+        "osm_id": "node/6164079116",
+        "name": "Ruinele Hanului Șerban Vodă",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.916206,
+          45.753337
+        ]
+      },
+      "properties": {
+        "osm_id": "node/6224591847",
+        "name": "Cetatea Barabaș",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.875967,
+          46.626455
+        ]
+      },
+      "properties": {
+        "osm_id": "node/6250569418",
+        "name": "Castrul roman de la Călugăreni",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.630991,
+          44.254063
+        ]
+      },
+      "properties": {
+        "osm_id": "node/6338445993",
+        "name": "Градац",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.85664,
+          45.979235
+        ]
+      },
+      "properties": {
+        "osm_id": "node/6356223535",
+        "name": "Cetatea Fetei",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.442215,
+          44.81303
+        ]
+      },
+      "properties": {
+        "osm_id": "node/6400528147",
+        "name": "Сабирни логор Сајмиште",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "1941",
+        "addr_county": "",
+        "access": "yes",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.21747,
+          44.934334
+        ]
+      },
+      "properties": {
+        "osm_id": "node/6738820327",
+        "name": "Biserica „Sfinții Voievozi” (conservare)",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.132024,
+          48.158792
+        ]
+      },
+      "properties": {
+        "osm_id": "node/7403403183",
+        "name": "Замок Нялаб",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.264646,
+          43.640497
+        ]
+      },
+      "properties": {
+        "osm_id": "node/7468236307",
+        "name": "terme",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.817372,
+          43.715389
+        ]
+      },
+      "properties": {
+        "osm_id": "node/7521407791",
+        "name": "Латин Град",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.223267,
+          47.926968
+        ]
+      },
+      "properties": {
+        "osm_id": "node/7682180230",
+        "name": "Зруйнована альтанка",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.560299,
+          47.224404
+        ]
+      },
+      "properties": {
+        "osm_id": "node/7690691711",
+        "name": "Herpályi Csonkatorony",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.63678,
+          47.142831
+        ]
+      },
+      "properties": {
+        "osm_id": "node/7765056903",
+        "name": "Ruinele Bisericii Reformate din Bobâlna",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.885716,
+          45.748618
+        ]
+      },
+      "properties": {
+        "osm_id": "node/8332289820",
+        "name": "Cetatea Sibielului (Cetatea Salgo)",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "yes",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.271977,
+          45.653078
+        ]
+      },
+      "properties": {
+        "osm_id": "node/8356172023",
+        "name": "Cetatea Tălmaciu",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "Construită la 1370, cetatea este situată la sudul localității, pe un deal ce domină trecerea spre defileul Oltului. A făcut parte din sistemul de apărare a sud-estului Transilvaniei.",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.287729,
+          45.079327
+        ]
+      },
+      "properties": {
+        "osm_id": "node/8738441104",
+        "name": "Buridava",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "yes",
+        "description": "Buridava was a fortified Dacian settlement dating from 2nd century BC.",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.791667,
+          45.389599
+        ]
+      },
+      "properties": {
+        "osm_id": "node/8772055302",
+        "name": "La Stâna Roșca",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.800751,
+          47.236445
+        ]
+      },
+      "properties": {
+        "osm_id": "node/8790489852",
+        "name": "Dacidava",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.624614,
+          48.055053
+        ]
+      },
+      "properties": {
+        "osm_id": "node/8849729492",
+        "name": "Окопи з часів Першої світової війни",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.949395,
+          47.75528
+        ]
+      },
+      "properties": {
+        "osm_id": "node/8971479870",
+        "name": "Ruined gigantic factory",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "Paintball is offered here",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.147295,
+          46.936113
+        ]
+      },
+      "properties": {
+        "osm_id": "node/9045696453",
+        "name": "Cetatea Almașului",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.312056,
+          48.198974
+        ]
+      },
+      "properties": {
+        "osm_id": "node/9108897871",
+        "name": "Aeroportul Soroca (abandonat)",
+        "historic": "",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.114133,
+          47.22555
+        ]
+      },
+      "properties": {
+        "osm_id": "node/9116032895",
+        "name": "Csonka-torony",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "yes",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.410275,
+          46.827315
+        ]
+      },
+      "properties": {
+        "osm_id": "node/9135004170",
+        "name": "Zidurile bisericii vechi Nădășelu",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.870755,
+          47.848209
+        ]
+      },
+      "properties": {
+        "osm_id": "node/9209234266",
+        "name": "Зруйнована колиба",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.923901,
+          47.832397
+        ]
+      },
+      "properties": {
+        "osm_id": "node/9209251140",
+        "name": "Зруйнована колиба",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.985204,
+          47.307775
+        ]
+      },
+      "properties": {
+        "osm_id": "node/9497899005",
+        "name": "Porțiune de pavaj vechi",
+        "historic": "ruins",
+        "building": "ruins",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.588928,
+          48.139398
+        ]
+      },
+      "properties": {
+        "osm_id": "node/9502466429",
+        "name": "Руїни туристичного притулку",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "yes",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.433842,
+          48.271163
+        ]
+      },
+      "properties": {
+        "osm_id": "node/9502571517",
+        "name": "Velezdi várrom",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.763622,
+          43.843416
+        ]
+      },
+      "properties": {
+        "osm_id": "node/9778892033",
+        "name": "Biserică",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.491512,
+          46.100445
+        ]
+      },
+      "properties": {
+        "osm_id": "node/9792349243",
+        "name": "Attila vára",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.527717,
+          45.037007
+        ]
+      },
+      "properties": {
+        "osm_id": "node/9796525608",
+        "name": "Conacul D. Hariton",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "1930",
+        "addr_county": "",
+        "access": "",
+        "description": "Construit pe la 1930 de către boierul Gheorghe D. Hariton, proprietarul unor suprafețe întinse de teren, case și tot felul de clădiri din Săhăteni, conacul Hariton, sau ceea ce a mai rămas din el, mai poate fi încă admirat la marginea șoselei, pe DN 1B.",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.494656,
+          45.063807
+        ]
+      },
+      "properties": {
+        "osm_id": "node/9796568752",
+        "name": "Conacul Fintescu",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "Conacul Fintescu din Năeni este o construcţie în stil brâncovenesc ridicată în 1920 sub îndrumarea unui arhitect italian. În anii 40 a fost reşedinţa lui Ion N. Finţescu, deputat, decan al Facultății de  Drept din București și...",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.717608,
+          44.99019
+        ]
+      },
+      "properties": {
+        "osm_id": "node/9796570660",
+        "name": "Conacul Manciulescu",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "1920",
+        "addr_county": "",
+        "access": "",
+        "description": "Conacul Manciulescu din Cioranca, comuna Movila Banului, a fost ridicat în jurul anului 1920. A aparținut lui Virgil Mănciulescu, fost avocat și proprietar de pământuri.",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.709105,
+          45.082812
+        ]
+      },
+      "properties": {
+        "osm_id": "node/9796594283",
+        "name": "Conacul dr. Angelescu",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "Monument istoric și de arhitectură, conacul Angelescu din Stâlpu datează de la sfârșitul secolului al XIX-lea. De câțiva ani a fost retrocedat urmașilor familiei Angelescu – Monteoru. Astăzi, la fel ca vila surată din Monteoru, este bine ferecat și zace s",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.192101,
+          44.6209
+        ]
+      },
+      "properties": {
+        "osm_id": "node/9804259220",
+        "name": "Beciurile Palatului Domnesc",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.905511,
+          44.87459
+        ]
+      },
+      "properties": {
+        "osm_id": "node/9810919183",
+        "name": "Ruinele conacului brâncovenesc de vie din Valea Mare-Podgoria",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.544956,
+          46.224123
+        ]
+      },
+      "properties": {
+        "osm_id": "node/9857913112",
+        "name": "Capela tătară",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "yes",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.428464,
+          44.790856
+        ]
+      },
+      "properties": {
+        "osm_id": "node/9881398829",
+        "name": "Остаци стуба надвожњака некадашње пруге уског колосека Београд–Обреновац",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.317558,
+          47.405957
+        ]
+      },
+      "properties": {
+        "osm_id": "node/9895545711",
+        "name": "Mânăstirea Benedictină",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.328169,
+          47.41142
+        ]
+      },
+      "properties": {
+        "osm_id": "node/9895545712",
+        "name": "Cetatea Aurită",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.199423,
+          46.225187
+        ]
+      },
+      "properties": {
+        "osm_id": "node/9908097817",
+        "name": "Руїни лютеранської кірхи",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.38206,
+          45.552094
+        ]
+      },
+      "properties": {
+        "osm_id": "node/9964978160",
+        "name": "Вівцеферма №1",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.366524,
+          45.57427
+        ]
+      },
+      "properties": {
+        "osm_id": "node/9966336681",
+        "name": "Машинно-тракторний підрозділ (тракторна бригада) №3",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.404855,
+          45.573829
+        ]
+      },
+      "properties": {
+        "osm_id": "node/9966336682",
+        "name": "Свиновідгодівельний комплекс",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.317996,
+          45.572211
+        ]
+      },
+      "properties": {
+        "osm_id": "node/9966336683",
+        "name": "Свинорепродуктивний комплекс",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.349603,
+          45.555194
+        ]
+      },
+      "properties": {
+        "osm_id": "node/9966336685",
+        "name": "Свиновідгодівельний комплекс",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.345728,
+          45.538424
+        ]
+      },
+      "properties": {
+        "osm_id": "node/9966336762",
+        "name": "Ферми ВРХ №1",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.360747,
+          45.531631
+        ]
+      },
+      "properties": {
+        "osm_id": "node/9968108654",
+        "name": "Літня ферма КРС",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.338332,
+          45.571282
+        ]
+      },
+      "properties": {
+        "osm_id": "node/9968108729",
+        "name": "Свиновідгодівельний комплекс",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.319879,
+          45.569893
+        ]
+      },
+      "properties": {
+        "osm_id": "node/9968108732",
+        "name": "Племінна ферма ВРХ №2",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.3414,
+          45.537068
+        ]
+      },
+      "properties": {
+        "osm_id": "node/9968108733",
+        "name": "Ферми ВРХ №3",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.305449,
+          45.599016
+        ]
+      },
+      "properties": {
+        "osm_id": "node/9983259904",
+        "name": "Міжколгоспна будівельна організація",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "1958-1964",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.773038,
+          44.54683
+        ]
+      },
+      "properties": {
+        "osm_id": "node/9989932208",
+        "name": "Thermele Romane (sec. II-V)",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.773207,
+          44.546827
+        ]
+      },
+      "properties": {
+        "osm_id": "node/9989932209",
+        "name": "Incinta Acropolei Arhaice",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.773626,
+          44.547313
+        ]
+      },
+      "properties": {
+        "osm_id": "node/9989932210",
+        "name": "Tabernae-le romane",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.775315,
+          44.547165
+        ]
+      },
+      "properties": {
+        "osm_id": "node/9989932211",
+        "name": "Domus",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.894641,
+          45.855281
+        ]
+      },
+      "properties": {
+        "osm_id": "node/10004527032",
+        "name": "Amfiteatru",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.252883,
+          46.408895
+        ]
+      },
+      "properties": {
+        "osm_id": "node/10069344732",
+        "name": "Cetatea Dezna",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.271055,
+          46.466073
+        ]
+      },
+      "properties": {
+        "osm_id": "node/10069372223",
+        "name": "Cuptorul de Topit Fier",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.487136,
+          44.72405
+        ]
+      },
+      "properties": {
+        "osm_id": "node/10077437272",
+        "name": "Ruina vechii Mânăstiri Vodița",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.283197,
+          45.938578
+        ]
+      },
+      "properties": {
+        "osm_id": "node/10081825348",
+        "name": "Turnul Bisericii de Piatră - Băcăinți",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "yes",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.388469,
+          45.611101
+        ]
+      },
+      "properties": {
+        "osm_id": "node/10123339727",
+        "name": "Молочно-товарна ферма",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.534384,
+          43.916204
+        ]
+      },
+      "properties": {
+        "osm_id": "node/10135229598",
+        "name": "Ostaci manastira svetog Jovana Glavoseka, Zabrega",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.643052,
+          48.069
+        ]
+      },
+      "properties": {
+        "osm_id": "node/10139111778",
+        "name": "Окопи з часів Першої світової війни",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.479324,
+          45.748277
+        ]
+      },
+      "properties": {
+        "osm_id": "node/10147566019",
+        "name": "Летњиковац Маврокордато",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.785344,
+          46.316876
+        ]
+      },
+      "properties": {
+        "osm_id": "node/10166254909",
+        "name": "Harom Vára",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.310752,
+          44.315368
+        ]
+      },
+      "properties": {
+        "osm_id": "node/10240742029",
+        "name": "Ruinele Curții Domnești de la Brâncoveni",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.879102,
+          47.601671
+        ]
+      },
+      "properties": {
+        "osm_id": "node/10779576531",
+        "name": "Középkori templomrom",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.592426,
+          43.828996
+        ]
+      },
+      "properties": {
+        "osm_id": "node/10816074207",
+        "name": "Cazemata",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.7452,
+          44.668402
+        ]
+      },
+      "properties": {
+        "osm_id": "node/10839422570",
+        "name": "Fragment zid de incintă",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "1857",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.484075,
+          44.123917
+        ]
+      },
+      "properties": {
+        "osm_id": "node/10867319350",
+        "name": "Fosta Mănăstire Cătălui",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.652456,
+          45.55426
+        ]
+      },
+      "properties": {
+        "osm_id": "node/10875149294",
+        "name": "Ruina vechii cabane",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.649705,
+          44.387373
+        ]
+      },
+      "properties": {
+        "osm_id": "node/10881223536",
+        "name": "Schitul Codreni",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "1678",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.21237,
+          44.384715
+        ]
+      },
+      "properties": {
+        "osm_id": "node/10890056986",
+        "name": "Pivnițele boltite ale conacului\tManu",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.664306,
+          43.994445
+        ]
+      },
+      "properties": {
+        "osm_id": "node/10934091005",
+        "name": "Cazemata",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.947863,
+          47.901302
+        ]
+      },
+      "properties": {
+        "osm_id": "node/11060562677",
+        "name": "Кляуза Маріїн",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.831112,
+          44.650644
+        ]
+      },
+      "properties": {
+        "osm_id": "node/11067241458",
+        "name": "Lunca",
+        "historic": "",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.642127,
+          44.054497
+        ]
+      },
+      "properties": {
+        "osm_id": "node/11197840438",
+        "name": "Cazemata",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.635687,
+          46.260581
+        ]
+      },
+      "properties": {
+        "osm_id": "node/11250866028",
+        "name": "Világosi Mindszentek-kápolnája",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.094329,
+          44.445864
+        ]
+      },
+      "properties": {
+        "osm_id": "node/11410061369",
+        "name": "Casa Carol Benisch",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.887078,
+          46.353938
+        ]
+      },
+      "properties": {
+        "osm_id": "node/11459327665",
+        "name": "Cetatea Xántusz",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.382319,
+          46.110551
+        ]
+      },
+      "properties": {
+        "osm_id": "node/11473223552",
+        "name": "Cetatea Jimbor",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.39077,
+          44.81089
+        ]
+      },
+      "properties": {
+        "osm_id": "node/11567086641",
+        "name": "Ruina Hotelului Bauer",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "private",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.528097,
+          48.007586
+        ]
+      },
+      "properties": {
+        "osm_id": "node/11659417537",
+        "name": "Кляуза",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.639081,
+          47.227175
+        ]
+      },
+      "properties": {
+        "osm_id": "node/11671546711",
+        "name": "Gáborjáni földvár",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.477696,
+          45.788217
+        ]
+      },
+      "properties": {
+        "osm_id": "node/11673196591",
+        "name": "Ruinele conacului contesei Leopoldina Sztojánovics-Bogdanovich",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.887835,
+          45.754291
+        ]
+      },
+      "properties": {
+        "osm_id": "node/11701852975",
+        "name": "Furnalul nr. 5.",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "yes",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.887355,
+          45.755054
+        ]
+      },
+      "properties": {
+        "osm_id": "node/11701852976",
+        "name": "Furnalul nr. 6.",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "yes",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.897531,
+          45.765328
+        ]
+      },
+      "properties": {
+        "osm_id": "node/11701852977",
+        "name": "Furnalul nr. 9.",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "yes",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.897993,
+          45.766466
+        ]
+      },
+      "properties": {
+        "osm_id": "node/11701852978",
+        "name": "Furnalul nr. 8.",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "yes",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.898537,
+          45.767652
+        ]
+      },
+      "properties": {
+        "osm_id": "node/11701852979",
+        "name": "Furnalul nr. 7.",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.899804,
+          45.770933
+        ]
+      },
+      "properties": {
+        "osm_id": "node/11701852980",
+        "name": "Aglomeratorul nr. 2.",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.893462,
+          45.759099
+        ]
+      },
+      "properties": {
+        "osm_id": "node/11701852981",
+        "name": "Oțelăria Siemens-Martin nr. 2",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "yes",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.887161,
+          45.759105
+        ]
+      },
+      "properties": {
+        "osm_id": "node/11701852982",
+        "name": "Secția Cocso-Chimică.",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "yes",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.89166,
+          45.759451
+        ]
+      },
+      "properties": {
+        "osm_id": "node/11701852983",
+        "name": "Oțelăria Electrică nr. 1.",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "yes",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.891088,
+          45.758179
+        ]
+      },
+      "properties": {
+        "osm_id": "node/11701852984",
+        "name": "Fosta Oțelărie Siemens-Martin nr. 1.",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "yes",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.88985,
+          45.757817
+        ]
+      },
+      "properties": {
+        "osm_id": "node/11701852985",
+        "name": "Laminor 800.",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "yes",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.897716,
+          45.762736
+        ]
+      },
+      "properties": {
+        "osm_id": "node/11701852987",
+        "name": "Centrala Termo-Electrică nr. 3.",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "yes",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.888271,
+          45.753303
+        ]
+      },
+      "properties": {
+        "osm_id": "node/11701852988",
+        "name": "Furnalul nr. 4",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "yes",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.889702,
+          45.754169
+        ]
+      },
+      "properties": {
+        "osm_id": "node/11701852989",
+        "name": "Turnătoria",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "yes",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.889691,
+          45.756113
+        ]
+      },
+      "properties": {
+        "osm_id": "node/11701852990",
+        "name": "Mecanica 1.",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "yes",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.885638,
+          45.755086
+        ]
+      },
+      "properties": {
+        "osm_id": "node/11701852991",
+        "name": "Aglomeratorul nr. 1",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "permissive",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.893264,
+          45.753942
+        ]
+      },
+      "properties": {
+        "osm_id": "node/11701852992",
+        "name": "Centrala Termo-Electrică nr. 2.",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "yes",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.892653,
+          45.756611
+        ]
+      },
+      "properties": {
+        "osm_id": "node/11701852993",
+        "name": "Melanjorul nr. 1.",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "yes",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.895194,
+          45.762595
+        ]
+      },
+      "properties": {
+        "osm_id": "node/11701852994",
+        "name": "Melanjorul nr. 2.",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "yes",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.145902,
+          48.021956
+        ]
+      },
+      "properties": {
+        "osm_id": "node/11731567191",
+        "name": "Ruinele cetății Tămășeni",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.785582,
+          48.049154
+        ]
+      },
+      "properties": {
+        "osm_id": "node/11819843902",
+        "name": "Руины комбината панельного домостроения",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "permissive",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.03345,
+          44.898435
+        ]
+      },
+      "properties": {
+        "osm_id": "node/11843356835",
+        "name": "Ruinele conaculcui Brâncoveanu-Mavrocordat",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.794317,
+          46.628707
+        ]
+      },
+      "properties": {
+        "osm_id": "node/11988067320",
+        "name": "Urmele Cetății Vársarka",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.952816,
+          43.742174
+        ]
+      },
+      "properties": {
+        "osm_id": "node/12012355787",
+        "name": "Османски хамам",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.9331,
+          44.811535
+        ]
+      },
+      "properties": {
+        "osm_id": "node/12082918427",
+        "name": "Penticiarul Strâmba",
+        "historic": "",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.863562,
+          46.763925
+        ]
+      },
+      "properties": {
+        "osm_id": "node/12105567454",
+        "name": "La Cazemata",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.896441,
+          45.755936
+        ]
+      },
+      "properties": {
+        "osm_id": "node/12222369827",
+        "name": "Cetatea Melcului",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.916991,
+          43.814264
+        ]
+      },
+      "properties": {
+        "osm_id": "node/12227720455",
+        "name": "Разрушена джамия",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.943664,
+          44.173584
+        ]
+      },
+      "properties": {
+        "osm_id": "node/12349012018",
+        "name": "Ruine beci",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "C18..C19",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.749195,
+          45.04418
+        ]
+      },
+      "properties": {
+        "osm_id": "node/12412630403",
+        "name": "Conacul Drăghici Cantacuzino",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.782493,
+          48.220306
+        ]
+      },
+      "properties": {
+        "osm_id": "node/12500906210",
+        "name": "Bencés Monostor romjai",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.782983,
+          48.219958
+        ]
+      },
+      "properties": {
+        "osm_id": "node/12500906211",
+        "name": "Rotunda rom",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.78,
+          43.693611
+        ]
+      },
+      "properties": {
+        "osm_id": "node/12538762263",
+        "name": "Луцернария бургон",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.715122,
+          47.356229
+        ]
+      },
+      "properties": {
+        "osm_id": "node/12554070253",
+        "name": "Abandoned Industry",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.413643,
+          47.927691
+        ]
+      },
+      "properties": {
+        "osm_id": "node/12642980441",
+        "name": "Szent Kereszt-kápolna romjai",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.95848,
+          47.376104
+        ]
+      },
+      "properties": {
+        "osm_id": "node/12820810544",
+        "name": "Conacul Cantacuzino-Pașcanu",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.896301,
+          45.889158
+        ]
+      },
+      "properties": {
+        "osm_id": "node/12820888970",
+        "name": "Platforme artileriști",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.159412,
+          48.263269
+        ]
+      },
+      "properties": {
+        "osm_id": "node/12828485989",
+        "name": "Місце експериментальної чайної плантації радянського періоду",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.310477,
+          45.622908
+        ]
+      },
+      "properties": {
+        "osm_id": "node/12890470717",
+        "name": "Soarele de andezit",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.959506,
+          45.762991
+        ]
+      },
+      "properties": {
+        "osm_id": "node/12925587107",
+        "name": "Cetatea Saciova",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.093526,
+          44.429332
+        ]
+      },
+      "properties": {
+        "osm_id": "node/13031817932",
+        "name": "Ruinele Curții Boierilor Dudești",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.675557,
+          44.660245
+        ]
+      },
+      "properties": {
+        "osm_id": "node/13077656773",
+        "name": "Средњевековна кречана",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "customers",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.341754,
+          47.249845
+        ]
+      },
+      "properties": {
+        "osm_id": "node/13083872778",
+        "name": "Jósika kripta",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.431088,
+          47.887054
+        ]
+      },
+      "properties": {
+        "osm_id": "node/13192262275",
+        "name": "Aranybika-tető",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.303776,
+          47.062469
+        ]
+      },
+      "properties": {
+        "osm_id": "node/13197906009",
+        "name": "Conacul Hatfaludy din Hida",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "private",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.814121,
+          47.908087
+        ]
+      },
+      "properties": {
+        "osm_id": "node/13291066924",
+        "name": "Abandoned ZIL",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.44943,
+          46.021033
+        ]
+      },
+      "properties": {
+        "osm_id": "node/13325164382",
+        "name": "Cetatea Zebernicului",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.311907,
+          47.760921
+        ]
+      },
+      "properties": {
+        "osm_id": "node/13458712636",
+        "name": "Cetatea din Seini",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.446071,
+          46.082071
+        ]
+      },
+      "properties": {
+        "osm_id": "node/13547191885",
+        "name": "Cetatea Tăuți",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.891919,
+          46.571079
+        ]
+      },
+      "properties": {
+        "osm_id": "node/13641728591",
+        "name": "Vasile Roaită",
+        "historic": "memorial",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.603237,
+          43.964586
+        ]
+      },
+      "properties": {
+        "osm_id": "node/13767358956",
+        "name": "Борач на Кршу",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.385039,
+          47.110602
+        ]
+      },
+      "properties": {
+        "osm_id": "node/13785248911",
+        "name": "Cetatea Piatra Șoimului",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.809975,
+          45.278556
+        ]
+      },
+      "properties": {
+        "osm_id": "node/13885420237",
+        "name": "Mina",
+        "historic": "mine_adit",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.753474,
+          46.208027
+        ]
+      },
+      "properties": {
+        "osm_id": "node/13947913798",
+        "name": "Casa de apă",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.633619,
+          46.462246
+        ]
+      },
+      "properties": {
+        "osm_id": "node/14056940233",
+        "name": "Ruinele Bisericii Unitariene",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "permissive",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.680421,
+          44.673191
+        ]
+      },
+      "properties": {
+        "osm_id": "node/14087700937",
+        "name": "Cetatea Ladislau",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.260734,
+          46.465085
+        ]
+      },
+      "properties": {
+        "osm_id": "node/14110612901",
+        "name": "Salon de cura - Gyogyterem",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.611755,
+          45.647868
+        ]
+      },
+      "properties": {
+        "osm_id": "node/14135321101",
+        "name": "Baia 2",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.601675,
+          45.650183
+        ]
+      },
+      "properties": {
+        "osm_id": "node/14135321201",
+        "name": "Baia 1",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.985139,
+          45.593702
+        ]
+      },
+      "properties": {
+        "osm_id": "node/14248569201",
+        "name": "Cetatea Regală a Hațegului",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.724432,
+          47.75761
+        ]
+      },
+      "properties": {
+        "osm_id": "node/14273161650",
+        "name": "Ruine baraj Izvoare",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.22113,
+          46.585573
+        ]
+      },
+      "properties": {
+        "osm_id": "node/14357072933",
+        "name": "Szegvári Vár",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "unknown",
+        "description": "",
+        "heritage": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.735928,
+          44.229707
+        ]
+      },
+      "properties": {
+        "osm_id": "node/14368942006",
+        "name": "Црква Преображења Христовог",
+        "historic": "ruins",
+        "building": "",
+        "start_date": "",
+        "addr_county": "",
+        "access": "yes",
+        "description": "",
+        "heritage": ""
+      }
+    }
+  ]
+}

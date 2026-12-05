@@ -1,0 +1,23 @@
+export const environment = {
+  production: false,
+  arcgisApiKey: 'YOUR_ARCGIS_LOCATION_PLATFORM_API_KEY',
+  /**
+   * URL-ul Hosted Feature Layer din ArcGIS Online (Task A4).
+   * Dacă rămâne gol, harta încarcă automat /data/locuri_initiale.geojson ca GeoJSONLayer.
+   */
+  locuriFeatureLayerUrl: '',
+  /**
+   * URL-ul Hosted Feature Layer Judete_RO (Task A5).
+   */
+  judeteFeatureLayerUrl: '',
+  /**
+   * URL-ul backend-ului Flask (Alexia – Task B2).
+   */
+  apiBaseUrl: 'http://localhost:5000/api',
+  /**
+   * Configurare Supabase (Alexia – Task C2).
+   */
+  supabaseUrl: '',
+  supabaseAnonKey: '',
+};
+

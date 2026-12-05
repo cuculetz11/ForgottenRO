@@ -1,0 +1,8 @@
+<div class="map-wrapper">
+  <div #mapViewNode class="map-view"></div>
+
+  <div class="map-status-badge" [class.ready]="mapReady()">
+    <span class="dot"></span>
+    <span>{{ mapReady() ? dataSourceLabel() : 'Se încarcă harta ArcGIS...' }}</span>
+  </div>
+</div>

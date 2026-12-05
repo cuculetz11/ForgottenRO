@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Build outputs
+frontend/dist/
+frontend/.angular/
+
+# Environment & secrets (NEVER commit API keys or passwords)
+.env
+.env.*
+!.env.example
+frontend/src/environments/environment.ts
+frontend/src/environments/environment.development.ts
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
