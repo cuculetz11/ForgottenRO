@@ -15,6 +15,7 @@ import GeoJSONLayer from '@arcgis/core/layers/GeoJSONLayer';
 import GraphicsLayer from '@arcgis/core/layers/GraphicsLayer';
 
 import { environment } from '../../../environments/environment';
+import { createPlacesClusterConfig, createPlacesRenderer } from './places-layer.config';
 
 @Component({
   selector: 'app-map',
@@ -65,6 +66,10 @@ export class MapComponent implements OnInit, OnDestroy {
       });
       this.dataSourceLabel.set('GeoJSON local');
     }
+
+    // A7 + A8: simbolizare pe categorii și clustering (pe ambele surse de date)
+    this.placesLayer.renderer = createPlacesRenderer();
+    this.placesLayer.featureReduction = createPlacesClusterConfig();
 
     this.map.addMany([this.placesLayer, this.routesLayer]);
 
