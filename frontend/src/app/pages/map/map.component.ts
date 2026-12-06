@@ -16,6 +16,7 @@ import GraphicsLayer from '@arcgis/core/layers/GraphicsLayer';
 
 import { environment } from '../../../environments/environment';
 import { createPlacesClusterConfig, createPlacesRenderer } from './places-layer.config';
+import { createCountiesLayer } from './judete-layer.config';
 
 @Component({
   selector: 'app-map',
@@ -32,6 +33,7 @@ export class MapComponent implements OnInit, OnDestroy {
   private view?: MapView;
   private map?: EsriMap;
   private placesLayer?: FeatureLayer | GeoJSONLayer;
+  private countiesLayer?: FeatureLayer | GeoJSONLayer;
   private readonly routesLayer = new GraphicsLayer({ title: 'Trasee' });
 
   ngOnInit(): void {
@@ -71,7 +73,10 @@ export class MapComponent implements OnInit, OnDestroy {
     this.placesLayer.renderer = createPlacesRenderer();
     this.placesLayer.featureReduction = createPlacesClusterConfig();
 
-    this.map.addMany([this.placesLayer, this.routesLayer]);
+    // A5: contururile județelor, sub locuri și trasee
+    this.countiesLayer = createCountiesLayer(environment.judeteFeatureLayerUrl);
+
+    this.map.addMany([this.countiesLayer, this.placesLayer, this.routesLayer]);
 
     this.view = new MapView({
       container: this.mapViewEl().nativeElement,

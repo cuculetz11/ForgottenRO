@@ -8,6 +8,7 @@ export const environment = {
   locuriFeatureLayerUrl: '',
   /**
    * URL-ul Hosted Feature Layer Judete_RO (Task A5).
+   * Dacă rămâne gol, harta încarcă automat /data/judete_ro.geojson ca GeoJSONLayer.
    */
   judeteFeatureLayerUrl: '',
   /**
