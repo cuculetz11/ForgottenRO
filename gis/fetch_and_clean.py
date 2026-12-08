@@ -4,12 +4,21 @@ ForgottenRO – Pipeline Date GIS (Task-uri A1, A2, A3)
 - A1: Rulează query-ul Overpass API pentru locuri abandonate din România -> locuri_osm.geojson
 - A2: Curăță datele OSM (fără nume, duplicate pe 100 m, în afara României) și mapează categoria + județul
 - A3: Combină cu locuri documentate din Lista Monumentelor Istorice -> locuri_initiale.csv & locuri_initiale.geojson
+
+Județul fiecărui loc se determină prin point-in-polygon pe judete_ro.geojson
+(generat de fetch_judete.py, Task A5); locurile din afara județelor sunt eliminate.
+
+Utilizare:
+    python3 fetch_judete.py              # o singură dată (sau când vrei contururi noi)
+    python3 fetch_and_clean.py           # descarcă OSM din nou + regenerează setul
+    python3 fetch_and_clean.py --offline # refolosește locuri_osm.geojson existent
 """
 
 import csv
 import json
 import math
 import pathlib
+import sys
 import urllib.parse
 import urllib.request
 
@@ -18,29 +27,12 @@ QUERY_FILE = GIS_DIR / "overpass_query.ql"
 RAW_OSM_GEOJSON = GIS_DIR / "locuri_osm.geojson"
 OUT_CSV = GIS_DIR / "locuri_initiale.csv"
 OUT_GEOJSON = GIS_DIR / "locuri_initiale.geojson"
+COUNTIES_GEOJSON = GIS_DIR / "judete_ro.geojson"
 
 OVERPASS_ENDPOINTS = [
     "https://overpass-api.de/api/interpreter",
     "https://overpass.kumi.systems/api/interpreter",
 ]
-
-# Centroizi aproximativi ai județelor României (pentru completarea automată a județului când lipsește din OSM)
-COUNTY_CENTROIDS = {
-    "Alba": (46.07, 23.58), "Arad": (46.18, 21.32), "Argeș": (44.86, 24.87),
-    "Bacău": (46.57, 26.91), "Bihor": (47.05, 21.92), "Bistrița-Năsăud": (47.13, 24.50),
-    "Botoșani": (47.75, 26.67), "Brașov": (45.65, 25.60), "Brăila": (45.27, 27.96),
-    "București": (44.43, 26.10), "Buzău": (45.15, 26.82), "Caraș-Severin": (45.30, 21.89),
-    "Călărași": (44.20, 27.33), "Cluj": (46.77, 23.59), "Constanța": (44.18, 28.63),
-    "Covasna": (45.87, 25.79), "Dâmbovița": (44.93, 25.46), "Dolj": (44.32, 23.80),
-    "Galați": (45.44, 28.05), "Giurgiu": (43.90, 25.97), "Gorj": (45.04, 23.27),
-    "Harghita": (46.36, 25.80), "Hunedoara": (45.75, 22.90), "Ialomița": (44.56, 27.37),
-    "Iași": (47.16, 27.59), "Ilfov": (44.53, 26.12), "Maramureș": (47.66, 23.58),
-    "Mehedinți": (44.63, 22.66), "Mureș": (46.54, 24.56), "Neamț": (46.93, 26.37),
-    "Olt": (44.43, 24.36), "Prahova": (44.94, 26.02), "Satu Mare": (47.79, 22.89),
-    "Sălaj": (47.19, 23.06), "Sibiu": (45.80, 24.15), "Suceava": (47.65, 26.26),
-    "Teleorman": (43.97, 25.33), "Timiș": (45.75, 21.23), "Tulcea": (45.18, 28.80),
-    "Vaslui": (46.64, 27.73), "Vâlcea": (45.10, 24.37), "Vrancea": (45.70, 27.18),
-}
 
 # Locuri documentate din Lista Monumentelor Istorice (LMI) & surse publice (Task A3)
 LMI_PLACES = [
@@ -336,7 +328,7 @@ LMI_PLACES = [
     {
         "nume": "Mănăstirea Chiajna (Ruine)",
         "categorie": "altele",
-        "judet": "Ilfov",
+        "judet": "București",
         "lat": 44.4694,
         "lon": 26.0172,
         "acces": "public",
@@ -362,14 +354,36 @@ def haversine_m(lat1: float, lon1: float, lat2: float, lon2: float) -> float:
     return 2 * r * math.atan2(math.sqrt(a), math.sqrt(1 - a))
 
 
-def nearest_county(lat: float, lon: float) -> str:
-    best_name, best_d = "Altele", float("inf")
-    for county, (clat, clon) in COUNTY_CENTROIDS.items():
-        d = (lat - clat) ** 2 + (lon - clon) ** 2
-        if d < best_d:
-            best_d = d
-            best_name = county
-    return best_name
+def load_counties() -> list[tuple[str, tuple[float, float, float, float], list]]:
+    """Încarcă poligoanele județelor: (nume, bbox, multipoligon)."""
+    if not COUNTIES_GEOJSON.exists():
+        sys.exit(f"Lipsește {COUNTIES_GEOJSON.name}: rulează întâi `python3 fetch_judete.py` (Task A5).")
+    counties = []
+    for feat in json.loads(COUNTIES_GEOJSON.read_text(encoding="utf-8"))["features"]:
+        polygons = feat["geometry"]["coordinates"]
+        xs = [x for poly in polygons for x, _ in poly[0]]
+        ys = [y for poly in polygons for _, y in poly[0]]
+        counties.append((feat["properties"]["judet"], (min(xs), min(ys), max(xs), max(ys)), polygons))
+    return counties
+
+
+def _point_in_ring(x: float, y: float, ring: list) -> bool:
+    inside = False
+    for (x1, y1), (x2, y2) in zip(ring, ring[1:]):
+        if (y1 > y) != (y2 > y) and x < (x2 - x1) * (y - y1) / (y2 - y1) + x1:
+            inside = not inside
+    return inside
+
+
+def county_for_point(lat: float, lon: float, counties: list) -> str | None:
+    """Județul care conține punctul, sau None dacă punctul e în afara României."""
+    for name, (minx, miny, maxx, maxy), polygons in counties:
+        if not (minx <= lon <= maxx and miny <= lat <= maxy):
+            continue
+        for outer, *holes in polygons:
+            if _point_in_ring(lon, lat, outer) and not any(_point_in_ring(lon, lat, h) for h in holes):
+                return name
+    return None
 
 
 def classify_category(name: str, tags: dict) -> str:
@@ -391,15 +405,16 @@ def classify_category(name: str, tags: dict) -> str:
     return "altele"
 
 
-def parse_year(raw: str) -> str:
+def parse_year(raw: str) -> int | None:
+    """An întreg sau None – câmpul rămâne numeric atât în CSV cât și în GeoJSON."""
     if not raw:
-        return ""
+        return None
     digits = "".join(ch for ch in raw if ch.isdigit())
     if len(digits) >= 4:
         yr = int(digits[:4])
         if 1000 <= yr <= 2026:
-            return str(yr)
-    return ""
+            return yr
+    return None
 
 
 def fetch_overpass() -> dict:
@@ -422,10 +437,23 @@ def fetch_overpass() -> dict:
     raise RuntimeError(f"Nu s-a putut contacta Overpass API: {last_err}")
 
 
+def load_raw_osm() -> list:
+    if not RAW_OSM_GEOJSON.exists():
+        return []
+    features = json.loads(RAW_OSM_GEOJSON.read_text(encoding="utf-8"))["features"]
+    print(f"[A1] Refolosesc {len(features)} elemente brute din {RAW_OSM_GEOJSON.name}")
+    return features
+
+
 def main() -> None:
+    offline = "--offline" in sys.argv[1:]
+    counties = load_counties()
+
     # 1) A1: Query Overpass & export raw GeoJSON
     raw_features = []
     try:
+        if offline:
+            raise RuntimeError("mod --offline")
         osm_json = fetch_overpass()
         for el in osm_json.get("elements", []):
             lat = el.get("lat") or (el.get("center") or {}).get("lat")
@@ -456,20 +484,28 @@ def main() -> None:
         )
         print(f"[A1] Salvat {len(raw_features)} elemente brute în {RAW_OSM_GEOJSON.name}")
     except Exception as exc:
-        print(f"[A1] Avertisment Overpass ({exc}); continui cu setul LMI curat.")
+        print(f"[A1] Overpass indisponibil ({exc}).")
+        raw_features = load_raw_osm()
+        if not raw_features:
+            print("[A1] Avertisment: nu există date OSM salvate; continui doar cu setul LMI.")
 
     # 2) A2 + A3: Curățare OSM (în România, fără duplicate pe 100 m, clasificare categorie/județ) + îmbinare cu LMI
     places = []
 
     # Prioritate LMI (date verificate, descrieri complete)
     for item in LMI_PLACES:
+        county = county_for_point(item["lat"], item["lon"], counties)
+        if county != item["judet"]:
+            print(f"  -> Avertisment LMI: «{item['nume']}» are județul {item['judet']}, dar coordonatele cad în {county}.")
         places.append(dict(item))
 
-    # Adaugă din OSM doar dacă nu există deja la < 100 m și e în bounding box-ul României
-    osm_added = 0
+    # Adaugă din OSM doar dacă e într-un județ al României și nu există deja un loc la < 100 m
+    outside_ro = 0
     for feat in raw_features:
         lon, lat = feat["geometry"]["coordinates"]
-        if not (43.5 <= lat <= 48.3 and 20.2 <= lon <= 29.8):
+        county = county_for_point(lat, lon, counties)
+        if county is None:
+            outside_ro += 1
             continue
         props = feat["properties"]
         name = props["name"].strip()
@@ -479,7 +515,6 @@ def main() -> None:
             continue
 
         cat = classify_category(name, props)
-        county = props.get("addr_county") or nearest_county(lat, lon)
         raw_access = (props.get("access") or "").lower()
         if raw_access in ("no", "private"):
             acces = "privat"
@@ -509,10 +544,10 @@ def main() -> None:
                 "poza_url": "",
             }
         )
-        osm_added += 1
 
     # Limităm opțional dacă sunt mii? Păstrăm până la 350 cele mai relevante (LMI + primele OSM) ca să meargă instant în ArcGIS Online & browser
     places = places[:350]
+    print(f"[A2] Eliminate {outside_ro} elemente OSM aflate în afara României")
     print(f"[A2+A3] Total locuri curate: {len(places)} (LMI: {len(LMI_PLACES)}, OSM adăugate: {len(places) - len(LMI_PLACES)})")
 
     # Export CSV (gata de upload în ArcGIS Online pentru Task A4)
