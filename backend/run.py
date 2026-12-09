@@ -1,0 +1,7 @@
+"""Pornește serverul de dezvoltare: python run.py → http://localhost:5000"""
+from app import create_app
+
+app = create_app()
+
+if __name__ == "__main__":
+    app.run(host="0.0.0.0", port=app.config["PORT"], debug=app.config["DEBUG"])
