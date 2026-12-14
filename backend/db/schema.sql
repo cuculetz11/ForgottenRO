@@ -3,9 +3,13 @@
 -- PostgreSQL pe Supabase. Rulează în Supabase → SQL Editor → New query.
 -- Scriptul poate fi rulat de mai multe ori: șterge și recreează tabelele.
 --
--- place_oid = OBJECTID-ul punctului din Feature Layer-ul Locuri_Abandonate
--- (ArcGIS Online). NU e cheie străină: backendul verifică existența locului
--- printr-un query pe Feature Layer înainte de a scrie.
+-- place_oid = ObjectId2-ul punctului din Feature Layer-ul Locuri_Abandonate
+-- (ArcGIS Online), adică ID-ul real (Object ID field) al layer-ului publicat.
+-- ATENȚIE: NU câmpul OBJECTID. Acela e doar o coloană copiată din CSV; un loc
+-- adăugat prin applyEdits (propunere aprobată) primește ObjectId2 automat, dar
+-- OBJECTID rămâne gol. Pentru cele 198 de locuri inițiale valorile coincid.
+-- NU e cheie străină: backendul verifică existența locului printr-un query pe
+-- Feature Layer (where ObjectId2 = ...) înainte de a scrie.
 -- =====================================================================
 
 drop table if exists notifications       cascade;
@@ -60,7 +64,7 @@ create table place_proposals (
                 check (status in ('pending','approved','rejected')),
     reviewed_by bigint references users(id) on delete set null,
     review_note text,
-    place_oid   integer,               -- completat la aprobare (applyEdits)
+    place_oid   integer,               -- completat la aprobare: objectId întors de applyEdits (= ObjectId2)
     created_at  timestamptz not null default now()
 );
 create index idx_proposals_status on place_proposals(status);
@@ -219,6 +223,13 @@ alter publication supabase_realtime add table comments, outing_messages, notific
 -- merge normal. Clientul (cheia anon) nu poate citi nimic până nu adăugăm
 -- politicile (Task C2): comments public, outing_messages doar participanții,
 -- notifications doar proprietarul.
+--
+-- DE DECIS până la C2/C11: login-ul e făcut de Flask, deci pentru Supabase
+-- clientul Angular e mereu anonim, iar politicile „doar participanții” /
+-- „doar proprietarul” nu au după ce să filtreze. Varianta uzuală: Flask
+-- semnează tokenul și cu secretul JWT al proiectului Supabase (claim-uri
+-- sub = id-ul din users, role = 'authenticated'), Angular îl trimite la
+-- Supabase, iar politicile citesc (auth.jwt() ->> 'sub')::bigint.
 -- ---------------------------------------------------------------------
 alter table users               enable row level security;
 alter table place_proposals     enable row level security;

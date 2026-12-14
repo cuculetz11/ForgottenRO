@@ -4,6 +4,7 @@ from flask_cors import CORS
 
 from .config import Config
 from .db import get_db
+from .jwt_setup import init_jwt
 from .routes import BLUEPRINTS
 
 
@@ -14,6 +15,7 @@ def create_app() -> Flask:
 
     # Doar frontend-ul Angular (CORS_ORIGINS din .env) poate apela /api/*
     CORS(app, resources={r"/api/*": {"origins": app.config["CORS_ORIGINS"]}})
+    init_jwt(app)
 
     for bp in BLUEPRINTS:
         app.register_blueprint(bp)
